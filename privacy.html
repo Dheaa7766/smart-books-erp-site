@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>سياسة الخصوصية — Smart Books ERP</title>
+    <meta
+      name="description"
+      content="سياسة الخصوصية الخاصة بموقع وبرنامج Smart Books ERP لنظام Windows."
+    />
+    <meta name="theme-color" content="#0B1F3A" />
+    <link rel="icon" type="image/png" href="assets/icon.png" />
+    <link rel="apple-touch-icon" href="assets/icon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#privacy-main">تخطي إلى المحتوى</a>
+
+    <header class="site-header scrolled">
+      <div class="container header-inner">
+        <a href="index.html" class="brand" aria-label="Smart Books ERP">
+          <span class="brand-mark">
+            <img src="assets/icon.png" alt="Smart Books ERP Logo" />
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">Smart Books ERP</span>
+            <span class="brand-sub" id="pp-brand-sub">نظام محاسبي متكامل لإدارة الأعمال</span>
+          </span>
+        </a>
+
+        <div class="header-actions">
+          <a href="index.html" class="btn btn-outline-dark" id="pp-back-btn">العودة للرئيسية</a>
+          <button type="button" class="lang-toggle" id="pp-lang-toggle" aria-label="التبديل إلى اللغة الإنجليزية">
+            EN
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="privacy-main">
+      <section class="legal-hero">
+        <div class="container">
+          <span class="eyebrow" id="pp-eyebrow">وثيقة رسمية</span>
+          <h1 id="pp-title">سياسة الخصوصية</h1>
+          <p id="pp-updated">آخر تحديث: 23 ديسمبر 2026</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <article class="legal-card" id="pp-content"></article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-bottom" style="padding-top: 0; border-top: none">
+          <span>© <span id="pp-year">2026</span> Smart Books ERP — <span id="pp-rights">جميع الحقوق محفوظة.</span></span>
+          <a href="index.html" id="pp-footer-home">الصفحة الرئيسية</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script>
+      (function () {
+        const CONFIG = window.SMART_BOOKS_CONFIG || {};
+        const phone = (CONFIG.whatsappNumber || "").replace(/[^\d]/g, "");
+        const email = (CONFIG.contactEmail || "").trim();
+
+        const CONTENT = {
+          ar: {
+            title: "سياسة الخصوصية",
+            pageTitle: "سياسة الخصوصية — Smart Books ERP",
+            brandSub: "نظام محاسبي متكامل لإدارة الأعمال",
+            backBtn: "العودة للرئيسية",
+            langToggle: "EN",
+            langAria: "التبديل إلى اللغة الإنجليزية",
+            eyebrow: "وثيقة رسمية",
+            updated: "آخر تحديث: 23 ديسمبر 2026",
+            rights: "جميع الحقوق محفوظة.",
+            footerHome: "الصفحة الرئيسية",
+            sections: [
+              {
+                h: "1. نظرة عامة",
+                p: [
+                  "نحترم خصوصية مستخدمي موقع وبرنامج Smart Books ERP. توضح هذه السياسة كيفية التعامل مع البيانات عند تصفح هذا الموقع التعريفي أو عند استخدام برنامج Smart Books ERP على نظام التشغيل Windows."
+                ]
+              },
+              {
+                h: "2. بيانات برنامج Smart Books ERP (العمل Offline)",
+                list: [
+                  "يعمل Smart Books ERP محلياً (Offline) على جهاز الكمبيوتر الخاص بك بنظام Windows دون الحاجة إلى اتصال دائم بالإنترنت.",
+                  "يتم حفظ جميع بياناتك المحاسبية والتجارية — مثل الفواتير والعملاء والموردين والمخزون والحسابات والقيود والتقارير — محلياً على جهازك فقط.",
+                  "لا يقوم الموقع بجمع بياناتك المحاسبية أو رفعها تلقائياً إلى خوادم خارجية.",
+                  "تقع مسؤولية حفظ النسخ الاحتياطية وتأمينها وتخزينها في مكان آمن على عاتق المستخدم."
+                ]
+              },
+              {
+                h: "3. بيانات الموقع التعريفي",
+                list: [
+                  "هذا الموقع هو موقع ثابت (Static) للتعريف بالبرنامج وإتاحة رابط التحميل وقنوات التواصل.",
+                  "لا يرسل نموذج الاستفسار الاختياري أي بيانات إلى خادم تلقائياً؛ وإنما يجهز نص الرسالة فقط لتفتحه أنت عبر WhatsApp أو تنسخه يدوياً.",
+                  "يستخدم الموقع التخزين المحلي في المتصفح (localStorage) لحفظ تفضيل اللغة فقط (العربية أو الإنجليزية)."
+                ]
+              },
+              {
+                h: "4. خدمات الطرف الثالث",
+                p: [
+                  "قد يحتوي الموقع على روابط تنقلك إلى خدمات خارجية تخضع لسياسات الخصوصية الخاصة بها، مثل:"
+                ],
+                list: [
+                  "WhatsApp: عند الضغط على أزرار التواصل أو الاشتراك.",
+                  "GitHub Releases: عند تحميل ملف التثبيت الخاص بنظام Windows.",
+                  "تطبيق البريد الإلكتروني: عند مراسلتنا عبر البريد الإلكتروني.",
+                  "Google Fonts: لتحميل الخطوط العربية والإنجليزية عند توفر اتصال بالإنترنت."
+                ]
+              },
+              {
+                h: "5. بيانات الاشتراك والترخيص",
+                p: [
+                  "عند تواصلك معنا لطلب الاشتراك أو شراء ترخيص Smart Books ERP، تُستخدم المعلومات التي تشاركها طوعياً (مثل الاسم أو رقم الهاتف أو البريد الإلكتروني ونوع الباقة المطلوبة) فقط لغرض الرد على طلبك وإتمام إجراءات الترخيص والتفعيل."
+                ]
+              },
+              {
+                h: "6. أمن المعلومات",
+                p: [
+                  "نوصي جميع المستخدمين بالحفاظ على تحديث نظام Windows، واستخدام كلمات مرور قوية لحساباتهم داخل البرنامج، وأخذ نسخ احتياطية دورية لقاعدة البيانات المحلية وحفظها في وسائط تخزين آمنة."
+                ]
+              },
+              {
+                h: "7. التعديلات على سياسة الخصوصية",
+                p: [
+                  "قد نقوم بتحديث هذه السياسة من وقت لآخر لتعكس أي تغييرات في البرنامج أو الموقع. سيتم عرض تاريخ آخر تحديث أعلى هذه الصفحة."
+                ]
+              },
+              {
+                h: "8. تواصل معنا",
+                p: [
+                  "إذا كانت لديك أي أسئلة حول سياسة الخصوصية هذه، يمكنك التواصل معنا مباشرة عبر:"
+                ],
+                contact: true
+              }
+            ]
+          },
+          en: {
+            title: "Privacy Policy",
+            pageTitle: "Privacy Policy — Smart Books ERP",
+            brandSub: "Integrated Business Accounting System",
+            backBtn: "Back to Home",
+            langToggle: "عربي",
+            langAria: "Switch to Arabic",
+            eyebrow: "Official Document",
+            updated: "Last updated: December 23, 2026",
+            rights: "All rights reserved.",
+            footerHome: "Home",
+            sections: [
+              {
+                h: "1. Overview",
+                p: [
+                  "We respect the privacy of Smart Books ERP website visitors and software users. This policy explains how data is handled when you browse this marketing website or use Smart Books ERP on Windows."
+                ]
+              },
+              {
+                h: "2. Smart Books ERP Software Data (Offline Operation)",
+                list: [
+                  "Smart Books ERP runs locally (offline) on your Windows computer without requiring a continuous internet connection.",
+                  "All accounting and business records — including invoices, customers, suppliers, inventory, accounts, journal entries, and reports — are stored locally on your device.",
+                  "This website does not collect or automatically upload your accounting data to external servers.",
+                  "Creating, securing, and storing backup copies in a safe location is the responsibility of the user."
+                ]
+              },
+              {
+                h: "3. Marketing Website Data",
+                list: [
+                  "This is a static website designed to present the software, provide the official download link, and share contact channels.",
+                  "The optional inquiry form does not submit data to a server automatically; it only prepares your message so you can open it in WhatsApp or copy it manually.",
+                  "The website uses browser localStorage solely to remember your selected language (Arabic or English)."
+                ]
+              },
+              {
+                h: "4. Third-Party Services",
+                p: [
+                  "This website may link to external services governed by their own privacy policies, including:"
+                ],
+                list: [
+                  "WhatsApp: when you click contact or subscription buttons.",
+                  "GitHub Releases: when you download the Windows installer.",
+                  "Your email client: when you click to send us an email.",
+                  "Google Fonts: to load Arabic and English typefaces when online."
+                ]
+              },
+              {
+                h: "5. Subscription & Licensing Communications",
+                p: [
+                  "When you contact us to request a subscription or license for Smart Books ERP, the details you voluntarily share (such as name, phone number, email, and chosen plan) are used solely to respond to your inquiry and coordinate licensing and activation."
+                ]
+              },
+              {
+                h: "6. Security Recommendations",
+                p: [
+                  "We recommend keeping Windows updated, using strong passwords inside the software, and regularly backing up your local database to secure storage."
+                ]
+              },
+              {
+                h: "7. Changes to This Policy",
+                p: [
+                  "We may update this Privacy Policy from time to time to reflect changes in the software or website. The latest revision date is displayed at the top of this page."
+                ]
+              },
+              {
+                h: "8. Contact Us",
+                p: [
+                  "If you have any questions regarding this Privacy Policy, you may contact us directly via:"
+                ],
+                contact: true
+              }
+            ]
+          }
+        };
+
+        let lang = "ar";
+        try {
+          const saved = localStorage.getItem("smartbooks_lang");
+          if (saved === "ar" || saved === "en") lang = saved;
+        } catch (e) {}
+
+        function render(nextLang) {
+          lang = nextLang === "en" ? "en" : "ar";
+          const d = CONTENT[lang];
+          document.documentElement.lang = lang;
+          document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+          document.title = d.pageTitle;
+          try {
+            localStorage.setItem("smartbooks_lang", lang);
+          } catch (e) {}
+
+          document.getElementById("pp-brand-sub").textContent = d.brandSub;
+          document.getElementById("pp-back-btn").textContent = d.backBtn;
+          document.getElementById("pp-eyebrow").textContent = d.eyebrow;
+          document.getElementById("pp-title").textContent = d.title;
+          document.getElementById("pp-updated").textContent = d.updated;
+          document.getElementById("pp-rights").textContent = d.rights;
+          document.getElementById("pp-footer-home").textContent = d.footerHome;
+
+          const toggle = document.getElementById("pp-lang-toggle");
+          toggle.textContent = d.langToggle;
+          toggle.setAttribute("aria-label", d.langAria);
+
+          const contactHtml = `
+            <ul class="legal-list legal-contact">
+              ${phone ? `<li><strong>WhatsApp:</strong> <a href="https://wa.me/${phone}" target="_blank" rel="noopener noreferrer" dir="ltr">+${phone}</a></li>` : ""}
+              ${email ? `<li><strong>${lang === "ar" ? "البريد الإلكتروني" : "Email"}:</strong> <a href="mailto:${email}" dir="ltr">${email}</a></li>` : ""}
+            </ul>`;
+
+          document.getElementById("pp-content").innerHTML = d.sections
+            .map((s) => `
+              <section class="legal-section">
+                <h2>${s.h}</h2>
+                ${(s.p || []).map((t) => `<p>${t}</p>`).join("")}
+                ${s.list ? `<ul class="legal-list">${s.list.map((li) => `<li>${li}</li>`).join("")}</ul>` : ""}
+                ${s.contact ? contactHtml : ""}
+              </section>`)
+            .join("");
+        }
+
+        document.getElementById("pp-lang-toggle").addEventListener("click", () => {
+          render(lang === "ar" ? "en" : "ar");
+        });
+        document.getElementById("pp-year").textContent = String(new Date().getFullYear());
+        render(lang);
+      })();
+    </script>
+  </body>
+</html>
